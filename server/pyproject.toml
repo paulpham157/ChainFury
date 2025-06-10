@@ -12,7 +12,7 @@ include = ["chainfury_server/static/*", "chainfury_server/static/*/*"]
 
 [tool.poetry.dependencies]
 python = ">=3.9,<3.12"
-black = "23.3.0"
+black = "25.1.0"
 fastapi = "^0.109.2"
 fire = "0.5.0"
 passlib = "1.7.4"
@@ -20,7 +20,7 @@ PyJWT = { version = "2.6.0", extras = ["crypto"] }
 requests = "^2.31.0"
 SQLAlchemy = "1.4.47"
 uvicorn = "0.27.1"
-PyMySQL = "1.0.3"
+PyMySQL = "1.1.1"
 urllib3 = ">=1.26.18"
 cryptography = ">=41.0.6"
 snowflake_id = "1.0.1"
